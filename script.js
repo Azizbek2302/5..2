@@ -1,0 +1,6 @@
+let  ism = prompt("String type dagi malumot kiriting")
+let  num = +prompt("Number type dagi malumot kiriting")
+let  bool = Boolean(prompt("Boolean type dagi malumot kiriting"))
+alert(`siz kiritgan malumot ${ism} u ${typeof ism} type ga tegishli`)
+alert(`siz kiritgan malumot ${num} u ${typeof num} type ga tegishli`)
+alert(`siz kiritgan malumot ${bool} u ${typeof bool} type ga tegishli`)
